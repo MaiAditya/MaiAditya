@@ -11,10 +11,14 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-53 merged, 36 in review across 35 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+57 merged, 33 in review across 35 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
+| [openlit/openlit](https://github.com/openlit/openlit) | [#1953](https://github.com/openlit/openlit/pull/1953) | Mapped leading positional arguments onto `model`, `messages` and `input` when building telemetry. |
+| [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers) | [#4449](https://github.com/huggingface/sentence-transformers/pull/4449) | Moved the retrieval usage snippet to the base model card class so sparse cards use `encode_query` and `encode_document`. |
+| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | [#6902](https://github.com/pipecat-ai/pipecat/pull/6902) | Called `_push_transcription_finalized()` for an empty committed transcript, as the Deepgram services do. |
+| [deepset-ai/haystack-core-integrations](https://github.com/deepset-ai/haystack-core-integrations) | [#4303](https://github.com/deepset-ai/haystack-core-integrations/pull/4303) | Added `length` to `FINISH_REASON_MAPPING` so streaming and non-streaming replies report it, with a parametrized test. |
 | [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | [#7893](https://github.com/reflex-dev/reflex/pull/7893) | Added `EventCallback` overloads to `EventDecorator.__call__` and `EventNamespace.__new__`, and removed the test ignores. |
 | [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | [#7892](https://github.com/reflex-dev/reflex/pull/7892) | Named the trusted `X-Forwarded-Proto` in the warning and added a hint for the scheme mismatch case. |
 | [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | [#7867](https://github.com/reflex-dev/reflex/pull/7867) | Made the deprecation warning name every affected method once. |
