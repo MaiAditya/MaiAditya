@@ -11,10 +11,11 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-58 merged, 32 in review across 35 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+59 merged, 32 in review across 36 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
+| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | [#13693](https://github.com/deepset-ai/haystack/pull/13693) | Joined whitespace-only chunks to their neighbours and kept sentence chunks within `split_length`. |
 | [lmnr-ai/lmnr-python](https://github.com/lmnr-ai/lmnr-python) | [#438](https://github.com/lmnr-ai/lmnr-python/pull/438) | Recorded `**kwargs` as a dict under its own parameter name when a key collides, leaving other calls unchanged. |
 | [openlit/openlit](https://github.com/openlit/openlit) | [#1953](https://github.com/openlit/openlit/pull/1953) | Mapped leading positional arguments onto `model`, `messages` and `input` when building telemetry. |
 | [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers) | [#4449](https://github.com/huggingface/sentence-transformers/pull/4449) | Moved the retrieval usage snippet to the base model card class so sparse cards use `encode_query` and `encode_document`. |
