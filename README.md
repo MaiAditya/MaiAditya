@@ -11,10 +11,11 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-59 merged, 32 in review across 36 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+60 merged, 32 in review across 36 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
+| [comet-ml/opik](https://github.com/comet-ml/opik) | [#9708](https://github.com/comet-ml/opik/pull/9708) | Logged the whole message and `finish_reason`, and filled span usage from `response.usage` with the OpenAI parser. |
 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | [#13693](https://github.com/deepset-ai/haystack/pull/13693) | Joined whitespace-only chunks to their neighbours and kept sentence chunks within `split_length`. |
 | [lmnr-ai/lmnr-python](https://github.com/lmnr-ai/lmnr-python) | [#438](https://github.com/lmnr-ai/lmnr-python/pull/438) | Recorded `**kwargs` as a dict under its own parameter name when a key collides, leaving other calls unchanged. |
 | [openlit/openlit](https://github.com/openlit/openlit) | [#1953](https://github.com/openlit/openlit/pull/1953) | Mapped leading positional arguments onto `model`, `messages` and `input` when building telemetry. |
