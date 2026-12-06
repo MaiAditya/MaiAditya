@@ -11,10 +11,11 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-60 merged, 36 in review across 37 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+61 merged, 43 in review across 37 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
+| [neuml/txtai](https://github.com/neuml/txtai) | [#1789](https://github.com/neuml/txtai/pull/1789) | Separate translated lines and chunks with a space |
 | [comet-ml/opik](https://github.com/comet-ml/opik) | [#9708](https://github.com/comet-ml/opik/pull/9708) | Logged the whole message and `finish_reason`, and filled span usage from `response.usage` with the OpenAI parser. |
 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | [#13693](https://github.com/deepset-ai/haystack/pull/13693) | Joined whitespace-only chunks to their neighbours and kept sentence chunks within `split_length`. |
 | [lmnr-ai/lmnr-python](https://github.com/lmnr-ai/lmnr-python) | [#438](https://github.com/lmnr-ai/lmnr-python/pull/438) | Recorded `**kwargs` as a dict under its own parameter name when a key collides, leaving other calls unchanged. |
