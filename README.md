@@ -11,11 +11,13 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-61 merged, 43 in review across 37 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+63 merged, 40 in review across 37 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
-| [neuml/txtai](https://github.com/neuml/txtai) | [#1789](https://github.com/neuml/txtai/pull/1789) | Separate translated lines and chunks with a space |
+| [neuml/txtai](https://github.com/neuml/txtai) | [#1794](https://github.com/neuml/txtai/pull/1794) | Set `stop_strings` next to the tokenizer in `HFLLM.parameters` and extended `testStop` to cover both paths. |
+| [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | [#6105](https://github.com/embeddings-benchmark/mteb/pull/6105) | Looked up static prompts in `prompts_dict` with `get_prompt`, as `OpenAIAPITokenEmbedWrapper` does. |
+| [neuml/txtai](https://github.com/neuml/txtai) | [#1789](https://github.com/neuml/txtai/pull/1789) | Joined translated lines and chunks of the same input with a space, in plain and `showmodels` output. |
 | [comet-ml/opik](https://github.com/comet-ml/opik) | [#9708](https://github.com/comet-ml/opik/pull/9708) | Logged the whole message and `finish_reason`, and filled span usage from `response.usage` with the OpenAI parser. |
 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | [#13693](https://github.com/deepset-ai/haystack/pull/13693) | Joined whitespace-only chunks to their neighbours and kept sentence chunks within `split_length`. |
 | [lmnr-ai/lmnr-python](https://github.com/lmnr-ai/lmnr-python) | [#438](https://github.com/lmnr-ai/lmnr-python/pull/438) | Recorded `**kwargs` as a dict under its own parameter name when a key collides, leaving other calls unchanged. |
