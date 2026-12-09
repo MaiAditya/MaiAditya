@@ -11,10 +11,12 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-64 merged, 39 in review across 37 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+66 merged, 37 in review across 37 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
+| [weaviate/weaviate-python-client](https://github.com/weaviate/weaviate-python-client) | [#2272](https://github.com/weaviate/weaviate-python-client/pull/2272) | Read the `xai` and `deepseek` metadata fields and added their types to the `GenerativeMetadata` union. |
+| [PostHog/posthog-python](https://github.com/PostHog/posthog-python) | [#1353](https://github.com/PostHog/posthog-python/pull/1353) | Set `$ai_cache_reporting_exclusive` to `False` for OpenAI-shaped usage, as the Gemini wrapper already does. |
 | [comet-ml/opik](https://github.com/comet-ml/opik) | [#10118](https://github.com/comet-ml/opik/pull/10118) | Treated a model name without `/` as provider `openai`, as DSPy does, and kept splitting prefixed names. |
 | [neuml/txtai](https://github.com/neuml/txtai) | [#1794](https://github.com/neuml/txtai/pull/1794) | Set `stop_strings` next to the tokenizer in `HFLLM.parameters` and extended `testStop` to cover both paths. |
 | [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | [#6105](https://github.com/embeddings-benchmark/mteb/pull/6105) | Looked up static prompts in `prompts_dict` with `get_prompt`, as `OpenAIAPITokenEmbedWrapper` does. |
