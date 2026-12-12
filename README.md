@@ -11,10 +11,11 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-67 merged, 38 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+68 merged, 37 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
+| [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | [#7891](https://github.com/reflex-dev/reflex/pull/7891) | Resolved the script directory and traceback file paths in `_raised_in_env_py()` before comparing them. |
 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | [#4377](https://github.com/Arize-ai/openinference/pull/4377) | Recorded cached, cache-write and reasoning token counts from `usage` details as span attributes, skipping missing values. |
 | [weaviate/weaviate-python-client](https://github.com/weaviate/weaviate-python-client) | [#2272](https://github.com/weaviate/weaviate-python-client/pull/2272) | Read the `xai` and `deepseek` metadata fields and added their types to the `GenerativeMetadata` union. |
 | [PostHog/posthog-python](https://github.com/PostHog/posthog-python) | [#1353](https://github.com/PostHog/posthog-python/pull/1353) | Set `$ai_cache_reporting_exclusive` to `False` for OpenAI-shaped usage, as the Gemini wrapper already does. |
