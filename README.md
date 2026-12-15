@@ -11,10 +11,11 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-72 merged, 33 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+73 merged, 32 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
+| [comet-ml/opik](https://github.com/comet-ml/opik) | [#10103](https://github.com/comet-ml/opik/pull/10103) | Joined streamed `reasoning_content` deltas into `message.reasoning_content` of the aggregated response. |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | [#9634](https://github.com/crewAIInc/crewAI/pull/9634) | Passed `base_url or api_base` to `_resolve_base_url`, so `api_base` now overrides env vars and defaults. |
 | [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | [#7882](https://github.com/reflex-dev/reflex/pull/7882) | Made `add_page` raise `RouteValueError` for routes that match the same URLs, including plugin-contributed pages. |
 | [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) | [#550](https://github.com/StarTrail-org/LEANN/pull/550) | Passed the `passage_id_scheme` stored in `meta.json` as `--id-scheme` when reconstructing build arguments. |
