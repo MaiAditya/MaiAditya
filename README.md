@@ -11,10 +11,14 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-68 merged, 37 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+72 merged, 33 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | [#9634](https://github.com/crewAIInc/crewAI/pull/9634) | Passed `base_url or api_base` to `_resolve_base_url`, so `api_base` now overrides env vars and defaults. |
+| [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | [#7882](https://github.com/reflex-dev/reflex/pull/7882) | Made `add_page` raise `RouteValueError` for routes that match the same URLs, including plugin-contributed pages. |
+| [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) | [#550](https://github.com/StarTrail-org/LEANN/pull/550) | Passed the `passage_id_scheme` stored in `meta.json` as `--id-scheme` when reconstructing build arguments. |
+| [deepset-ai/haystack-core-integrations](https://github.com/deepset-ai/haystack-core-integrations) | [#4399](https://github.com/deepset-ai/haystack-core-integrations/pull/4399) | Read `usage` from stream events, in a final chunk with choices or a trailing one without, into `meta["usage"]`. |
 | [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | [#7891](https://github.com/reflex-dev/reflex/pull/7891) | Resolved the script directory and traceback file paths in `_raised_in_env_py()` before comparing them. |
 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | [#4377](https://github.com/Arize-ai/openinference/pull/4377) | Recorded cached, cache-write and reasoning token counts from `usage` details as span attributes, skipping missing values. |
 | [weaviate/weaviate-python-client](https://github.com/weaviate/weaviate-python-client) | [#2272](https://github.com/weaviate/weaviate-python-client/pull/2272) | Read the `xai` and `deepseek` metadata fields and added their types to the `GenerativeMetadata` union. |
