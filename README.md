@@ -11,10 +11,11 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-74 merged, 34 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+75 merged, 35 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
+| [PostHog/posthog-python](https://github.com/PostHog/posthog-python) | [#1400](https://github.com/PostHog/posthog-python/pull/1400) | Read `custom.name` and `custom.input` from streamed deltas when there is no `function`, matching the non-streamed shape. |
 | [PostHog/posthog-python](https://github.com/PostHog/posthog-python) | [#1390](https://github.com/PostHog/posthog-python/pull/1390) | Read `tools` from dict configs too, with the same credential masking as typed tools. |
 | [comet-ml/opik](https://github.com/comet-ml/opik) | [#10103](https://github.com/comet-ml/opik/pull/10103) | Joined streamed `reasoning_content` deltas into `message.reasoning_content` of the aggregated response. |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | [#9634](https://github.com/crewAIInc/crewAI/pull/9634) | Passed `base_url or api_base` to `_resolve_base_url`, so `api_base` now overrides env vars and defaults. |
