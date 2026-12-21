@@ -11,10 +11,11 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-75 merged, 35 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+76 merged, 34 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
+| [neuml/txtai](https://github.com/neuml/txtai) | [#1946](https://github.com/neuml/txtai/pull/1946) | Required at least one object under the prefix when checking an index path, via a new `objects()` helper. |
 | [PostHog/posthog-python](https://github.com/PostHog/posthog-python) | [#1400](https://github.com/PostHog/posthog-python/pull/1400) | Read `custom.name` and `custom.input` from streamed deltas when there is no `function`, matching the non-streamed shape. |
 | [PostHog/posthog-python](https://github.com/PostHog/posthog-python) | [#1390](https://github.com/PostHog/posthog-python/pull/1390) | Read `tools` from dict configs too, with the same credential masking as typed tools. |
 | [comet-ml/opik](https://github.com/comet-ml/opik) | [#10103](https://github.com/comet-ml/opik/pull/10103) | Joined streamed `reasoning_content` deltas into `message.reasoning_content` of the aggregated response. |
