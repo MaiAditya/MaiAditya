@@ -11,10 +11,13 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-76 merged, 34 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+79 merged, 31 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
+| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | [#4816](https://github.com/Unstructured-IO/unstructured/pull/4816) | Added the caption to the first chunk's text and HTML, reduced its row budget, and restored it when reconstructing tables. |
+| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | [#4679](https://github.com/agentscope-ai/agentscope/pull/4679) | Raised a `RuntimeError` for non-terminal finish reasons, matching streaming mode, and added a test. |
+| [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | [#5897](https://github.com/embeddings-benchmark/mteb/pull/5897) | Excluded queries without reranking candidates in the shared retrieval filter, after maintainer review. |
 | [neuml/txtai](https://github.com/neuml/txtai) | [#1946](https://github.com/neuml/txtai/pull/1946) | Required at least one object under the prefix when checking an index path, via a new `objects()` helper. |
 | [PostHog/posthog-python](https://github.com/PostHog/posthog-python) | [#1400](https://github.com/PostHog/posthog-python/pull/1400) | Read `custom.name` and `custom.input` from streamed deltas when there is no `function`, matching the non-streamed shape. |
 | [PostHog/posthog-python](https://github.com/PostHog/posthog-python) | [#1390](https://github.com/PostHog/posthog-python/pull/1390) | Read `tools` from dict configs too, with the same credential masking as typed tools. |
