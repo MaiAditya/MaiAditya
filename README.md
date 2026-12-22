@@ -11,10 +11,11 @@ AI engineer working on agentic systems, retrieval and LLM applications for healt
 
 <!-- oss-contributions:start -->
 
-79 merged, 31 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
+80 merged, 30 in review across 40 repositories. Full log with commits and diffs: [MaiAditya/oss-contributions](https://github.com/MaiAditya/oss-contributions)
 
 | Project | PR | What I fixed |
 |---|---|---|
+| [docling-project/docling-core](https://github.com/docling-project/docling-core) | [#1059](https://github.com/docling-project/docling-core/pull/1059) | Wrapped additional `InlineGroup` children of a `TextItem` in `<text>`, leaving first-group nesting unchanged. |
 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | [#4816](https://github.com/Unstructured-IO/unstructured/pull/4816) | Added the caption to the first chunk's text and HTML, reduced its row budget, and restored it when reconstructing tables. |
 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | [#4679](https://github.com/agentscope-ai/agentscope/pull/4679) | Raised a `RuntimeError` for non-terminal finish reasons, matching streaming mode, and added a test. |
 | [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | [#5897](https://github.com/embeddings-benchmark/mteb/pull/5897) | Excluded queries without reranking candidates in the shared retrieval filter, after maintainer review. |
